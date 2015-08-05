@@ -10,4 +10,4 @@ The Writer source code targets the latest public build of Visual Studio 2015 on 
 * In an Administrator command prompt run `.\install`
 * Run `.\run` to launch Writer.
 
-Alternatively, you can build inside Visual Studio 2015. A solution file is located at `src\managed\writer.sln`. Launching Writer under the Visual Studio debugger is not supported at this time.
+Alternatively, you can build and run inside Visual Studio 2015, though you will still need to run the `.\install` manually. A solution file is located at `src\managed\writer.sln`.
