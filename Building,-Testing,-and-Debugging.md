@@ -9,6 +9,7 @@ The Writer source code targets the latest public build of Visual Studio 2015 on 
 * In an Administrator command prompt `cd OpenLiveWriter` and run `.\install`
 
 At this point, you can build and run inside Visual Studio 2015. A solution file is located at `.\src\managed\writer.sln`.
+
 Alternatively, you can build at the command prompt:
 * Run `.\build` to compile. The binaries are dropped in `.\src\managed\bin\i386\Writer\`
 * Run `.\run` to launch Writer.
