@@ -1,11 +1,15 @@
 # Frequently Asked Questions (FAQ)
-'Q: What is this?'
+
+*Q: What is this?*
 A: Open Live Writer is an open source for of the original Windows Live Writer; an application for authoring, editing, and publishing weblog posts.
-'Q: Does this replace Windows Live Writer?'
+
+*Q: Does this replace Windows Live Writer?*
 A: Technically no, spiritually yes.  Open Live Writer is designed to run side-by-side with Windows Live Writer so you can still use Windows Live Writer as you have been.  Spiritually, the volunteer team hopes that Open Live Writer will have all of the functionality of Windows Live Writer and much more.  
-Q: Why the DOT NET Foundation?
+
+*Q: Why the DOT NET Foundation?*
 A: The codebase is approximately 200,000 lines of C#.  
-Q: Does it work on older versions of Windows?
+
+*Q: Does it work on older versions of Windows?*
 A: We focused on Windows 10 for the v0.5 release.  We hope to support Windows 7 and Windows 8 
 Q: Does it work on a Mac?  On Linux?
 A: Since dot net runs on Mac OS and Linux, there’s no technical reason the code could not be enabled to run on Mac OS or Linux.  You can find the code on GitHub and submit a pull request.  
