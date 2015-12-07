@@ -1,5 +1,4 @@
-# Frequently Asked Questions (FAQ)
-Below are questions 
+Below are responses to frequently asked questions:
 
 **Q: What is this?**
 A: Open Live Writer is an open source for of the original Windows Live Writer; an application for authoring, editing, and publishing weblog posts.
