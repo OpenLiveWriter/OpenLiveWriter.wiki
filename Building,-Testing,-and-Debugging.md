@@ -6,7 +6,6 @@ The Writer source code targets the latest public build of Visual Studio 2015 on 
 ## Running the Code
 
 * Clone the sources: `git clone https://github.com/OpenLiveWriter/OpenLiveWriter.git`
-* In an Administrator command prompt `cd OpenLiveWriter` and run `.\install`
 
 At this point, you can build and run inside Visual Studio 2015. A solution file is located at `.\src\managed\writer.sln`.
 
