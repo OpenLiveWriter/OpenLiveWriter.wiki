@@ -1,7 +1,5 @@
-Below are responses to frequently asked questions:
-
 **Q: What is this?**
-A: Open Live Writer is an open source for of the original Windows Live Writer; an application for authoring, editing, and publishing weblog posts.
+A: Open Live Writer is an open source fork of the original Windows Live Writer; an application for authoring, editing, and publishing weblog posts.
 
 **Q: Does this replace Windows Live Writer?**
 A: Technically no, spiritually yes.  Open Live Writer is designed to run side-by-side with Windows Live Writer so you can still use Windows Live Writer as you have been.  Spiritually, the volunteer team hopes that Open Live Writer will have all of the functionality of Windows Live Writer and much more.  
@@ -13,16 +11,16 @@ A: The codebase is approximately 200,000 lines of C#.
 A: We focused on Windows 10 for the v0.5 release.  We hope to support Windows 7 and Windows 8 
 
 **Q: Does it work on a Mac?  On Linux?**
-A: Since dot net runs on Mac OS and Linux, there’s no technical reason the code could not be enabled to run on Mac OS or Linux.  You can find the code on GitHub and submit a pull request.  
+A: Since .NET runs on Mac OS and Linux, it is possible to port some of the code to run on Mac OS or Linux. But significant portions of the code use Windows-specific APIs. You are welcome to find the code on GitHub and fork it.
 
 **Q: Is this really free?**
-A: Open Live Writer is licensed under the MIT license which is OSI compliant..  
+A: Yes! Open Live Writer is licensed under the MIT license which is OSI compliant.
 
 **Q: I found a bug, what do I do?**
 A: Please submit an issue via GitHub: https://github.com/OpenLiveWriter/OpenLiveWriter/issues/new
 
 **Q: How can I get involved?**
-A: AWESOME!  We definitely welcome contributions.  Please complete our volunteer form (<link>) to indicate ways you are interested in helping from testing early builds and contributing code to helping with documentation, graphic design, the project website, and ore.  
+A: AWESOME!  We definitely welcome contributions.  Please complete our volunteer form (<link>) to indicate ways you are interested in helping from testing early builds and contributing code to helping with documentation, graphic design, the project website, and org.  
 
 **Q: Do Windows Live Writer plug-ins work with Open Live Writer?**
 A: We’re looking at plug-ins for the v1.0 release.  If you’re interested in helping, please complete our volunteer form (<link>)
