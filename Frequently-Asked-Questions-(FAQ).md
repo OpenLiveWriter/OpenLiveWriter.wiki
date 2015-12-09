@@ -4,7 +4,7 @@ A: Open Live Writer is an open source fork of the original Windows Live Writer; 
 ##### Q: Does this replace Windows Live Writer?
 A: Technically no, spiritually yes.  Open Live Writer is designed to run side-by-side with Windows Live Writer so you can still use Windows Live Writer as you have been.  Spiritually, the volunteer team hopes that Open Live Writer will have all of the functionality of Windows Live Writer and much more.  One of the best things about Windows Live Writer was the community behind it, this the community can really get involved with Open Live Writer.
 
-##### Q: Why the DOT NET Foundation?
+##### Q: Why the .NET Foundation?
 A: The codebase is approximately 200,000 lines of C# so it was a good fit. Take a look at their [About](http://www.dotnetfoundation.org/about) page to learn more.
 
 ##### Q: Does it work on older versions of Windows? 
