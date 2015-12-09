@@ -36,7 +36,7 @@ A: Here are a few ways you can support the Open Live Writer effort:
  * Use the product
  * If you like it, tell your friends
  * If you have suggestions, tell the volunteer team
- * Raise and issue or contribute code at [GitHub](https://github.com/OpenLiveWriter/)
+ * Raise and issue or contribute code at [GitHub](https://github.com/OpenLiveWriter/OpenLiveWriter)
 
 ##### Q: Can I subscribe to announcements?
 A: YES, we have an email list to which we’ll be sending announcements, [please subscribe](http://eepurl.com/bI77cP)
