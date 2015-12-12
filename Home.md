@@ -3,6 +3,6 @@ These docs serve as helpful aids to **developers** wishing to explore and contri
 
 
 ### Development
-* [FAQ](Frequently-Asked-Questions.md)
+* [FAQ](Frequently-Asked-Questions-(FAQ).md)
 * [Building, testing and debugging the sources](https://github.com/OpenLiveWriter/OpenLiveWriter/wiki/Building,-Testing,-and-Debugging)
 * [Glossary of Terms](Glossary.md)
