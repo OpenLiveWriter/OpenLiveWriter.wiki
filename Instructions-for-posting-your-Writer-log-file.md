@@ -1,0 +1,8 @@
+* Launch Open Live Writer
+* Click on **File** > **About Open Live Writer**
+* Click on **Show log file**
+* Email **Open Live Writer.log** to openlivewriter-team@dotnetfoundation.org.
+
+![image](https://cloud.githubusercontent.com/assets/134678/11914486/0dd7e96c-a637-11e5-8e81-6df8a4f52fd6.png)
+
+![image](https://cloud.githubusercontent.com/assets/134678/11914744/2d98afe8-a63c-11e5-80dd-a1a7c18a36c1.png)
